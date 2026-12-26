@@ -14,3 +14,9 @@
 | 의사결정 AI와 생물학 사례 | [처음 만나는 Jev](https://wikidocs.net/book/21616) · [처음 만나는 초파리 뇌](https://wikidocs.net/book/21794) | 공개 책 |
 
 피클 책은 기존 공개 제목을 유지합니다. Muse 원고는 독립 검수를 통과했고, 위키독스 게시와 공개 상태 확인이 끝나면 표에 위키독스 링크를 추가합니다. 다른 앱의 개별권도 같은 품질 기준을 통과한 뒤 추가합니다.
+
+## 다음 독립권 후보
+
+Pickle 비교 장에 등장한 [Manus](https://manus.im/en/blog/manus-browser-operator), [Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), [ChatGPT Work](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex), [Gemini Apps의 Tasks](https://support.google.com/gemini/answer/17094507)를 차례로 검토합니다. 이 목록은 출간 계획의 후보이며, 원고나 게시가 끝났다는 뜻은 아닙니다.
+
+각 권은 독립 저장소에 제품별 공식 자료의 확인일, 실제 사용으로 확인한 범위와 회사 설명의 구분, 단계별 실습, 권한·보안·실패 복구 분석, 출처가 분명한 로고와 본문 그림, 별도 검수를 갖춘 뒤 공개합니다. 제품명이 비슷하더라도 화면과 내부 기술을 다른 앱에서 옮겨 적지 않습니다.
