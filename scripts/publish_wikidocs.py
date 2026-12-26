@@ -6,9 +6,12 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
+import time
+from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,7 +21,13 @@ IMAGE_BASE = "https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/asset
 TITLE = "처음 만나는 Muse: 개인 AI 에이전트 사용과 기술 이해"
 SUMMARY = (
     "Meta Muse를 한국에서 처음 만나는 독자를 위한 비공식 안내서. "
-    "첫 작업부터 연결·승인·보안 구조·실패 복구까지 공식 자료와 실습 예시로 설명합니다."
+    "첫 작업부터 연결·승인·보안 구조·실패 복구까지 공식 자료와 실습 예시로 설명합니다.\n\n"
+    f"![처음 만나는 Muse 표지]({IMAGE_BASE}muse-book-cover.png)\n\n"
+    "**함께 읽기:** [처음 쓰는 피클 AI](https://wikidocs.net/book/21970) · "
+    "[처음 만나는 하네스](https://wikidocs.net/book/21451) · "
+    "[시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)\n\n"
+    "[원고와 출처](https://github.com/hae02y/muse-ai-manual) · "
+    "[독자 오픈채팅방](https://open.kakao.com/o/glN01iXi)"
 )
 
 
@@ -36,11 +45,16 @@ def identifier(value, *keys):
 
 
 def call(cli, *args):
-    result = subprocess.run([cli, "--json", *map(str, args)], text=True,
-                            capture_output=True, timeout=120, check=False)
-    if result.returncode:
-        raise RuntimeError(f"WikiDocs {args[:2]} failed: {result.stderr.strip()}")
-    return json.loads(result.stdout)
+    for attempt in range(4):
+        result = subprocess.run([cli, "--json", *map(str, args)], text=True,
+                                capture_output=True, timeout=120, check=False)
+        if result.returncode == 0:
+            return json.loads(result.stdout)
+        error = result.stderr + result.stdout
+        if attempt < 3 and re.search(r"429|rate limit|Too Many Requests|요청.{0,8}초과", error, re.I):
+            time.sleep(4 * 2 ** attempt)
+            continue
+        raise RuntimeError(f"WikiDocs {args[:2]} failed: {error.strip()}")
 
 
 def save(state):
@@ -49,9 +63,20 @@ def save(state):
     temporary.replace(STATE)
 
 
-def render(path):
+def render(path, state):
     content = path.read_text(encoding="utf-8")
-    return content.replace("../assets/", IMAGE_BASE)
+    for name, page in state["pages"].items():
+        content = content.replace(f"]({name})", f"](https://wikidocs.net/{page['id']})")
+    for relative, url in state["pages"][path.name].get("images", {}).items():
+        content = content.replace(f"]({relative})", f"]({url})")
+    return content
+
+
+def image_url(reply):
+    for url in re.findall(r'https://[^\s"<>\\)]+', json.dumps(reply, ensure_ascii=False)):
+        if urlsplit(url).hostname in {"wikidocs.net", "static.wikidocs.net"}:
+            return url
+    raise ValueError("WikiDocs upload did not return an image URL")
 
 
 def main():
@@ -72,32 +97,49 @@ def main():
                     "--summary", SUMMARY, "--open-yn", "Y", "--book-type", "B")
         state["book_id"] = identifier(book, "id", "book_id")
         save(state)
+        print(f"Book: {state['book_id']}", flush=True)
+    # Reserve all page IDs before resolving internal cross-references.
     for path in PAGES:
-        content = render(path)
+        if path.name in state["pages"]:
+            continue
+        heading = path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ").strip()
+        page = call(args.cli, "pages", "create", "--book-id", state["book_id"],
+                    "--subject", heading, "--content", heading, "--open-yn", "N")
+        state["pages"][path.name] = {"id": identifier(page, "id", "page_id"), "images": {}}
+        save(state)
+        print(f"Reserved {path.name}: {state['pages'][path.name]['id']}", flush=True)
+    for path in PAGES:
+        old = state["pages"][path.name]
+        page_id = old["id"]
+        images = old.setdefault("images", {})
+        for relative in re.findall(r"!\[[^\]\n]*\]\((\.\./assets/[^)]+)\)", path.read_text(encoding="utf-8")):
+            if relative not in images:
+                reply = call(args.cli, "pages", "upload-image", page_id, "--file", (path.parent / relative).resolve())
+                images[relative] = image_url(reply)
+                save(state)
+                time.sleep(2.65)
+        content = render(path, state)
         digest = hashlib.sha256(content.encode()).hexdigest()
         heading = content.splitlines()[0].removeprefix("# ").strip()
-        old = state["pages"].get(path.name)
-        if old and old["sha256"] == digest:
+        if old.get("sha256") == digest:
             continue
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", suffix=".md") as temp:
             temp.write(content)
             temp.flush()
-            if old:
-                page_id = old["id"]
-                call(args.cli, "pages", "update", page_id, "--subject", heading,
-                     "--content-file", temp.name, "--open-yn", "Y")
-            else:
-                page = call(args.cli, "pages", "create", "--book-id", state["book_id"],
-                            "--subject", heading, "--content-file", temp.name, "--open-yn", "Y")
-                page_id = identifier(page, "id", "page_id")
-        state["pages"][path.name] = {"id": page_id, "sha256": digest}
+            call(args.cli, "pages", "update", page_id, "--subject", heading,
+                 "--content-file", temp.name, "--open-yn", "Y")
+        old["sha256"] = digest
         save(state)
         print(f"{path.name}: {page_id}", flush=True)
     live = call(args.cli, "books", "get", state["book_id"])
-    live_ids = {int(item["id"]) for item in live.get("pages", []) if isinstance(item, dict) and "id" in item}
+    live_pages = {int(item["id"]): item for item in live.get("pages", []) if isinstance(item, dict) and "id" in item}
     expected = {item["id"] for item in state["pages"].values()}
-    if len(expected) != 20 or not expected.issubset(live_ids):
+    if len(expected) != 20 or set(live_pages) != expected:
         raise RuntimeError("WikiDocs book tree does not contain all 20 published pages")
+    for path in PAGES:
+        item = live_pages[state["pages"][path.name]["id"]]
+        if item.get("open_yn") != "Y" or item.get("content", "").strip() != render(path, state).strip():
+            raise RuntimeError(f"Published content mismatch: {path.name}")
     print(f"Verified https://wikidocs.net/book/{state['book_id']} ({len(expected)} pages)")
 
 

@@ -1,0 +1,146 @@
+{
+  "pages": {
+    "00.md": {
+      "id": 525647,
+      "images": {
+        "../assets/muse-official-icon.png": "https://static.wikidocs.net/images/page/525647/muse-official-icon.png",
+        "../assets/muse-book-cover.png": "https://static.wikidocs.net/images/page/525647/muse-book-cover.png"
+      },
+      "sha256": "d751fc86645102e04d01490140938f13c56e6b7a6b9443193dc6d098fd04320c"
+    },
+    "01.md": {
+      "id": 525648,
+      "images": {
+        "../assets/first-goal.png": "https://static.wikidocs.net/images/page/525648/first-goal.png"
+      },
+      "sha256": "07c22dd4fe09cf352765e63c319b9f03902574c4fcd303aeab82ac2715898997"
+    },
+    "02.md": {
+      "id": 525649,
+      "images": {
+        "../assets/connectors.png": "https://static.wikidocs.net/images/page/525649/connectors.png"
+      },
+      "sha256": "2b0f8e3a4099347490c7f2529a6e79d8eb65386f05084ac4c1dfd4023e02dcce"
+    },
+    "03.md": {
+      "id": 525650,
+      "images": {
+        "../assets/first-goal.png": "https://static.wikidocs.net/images/page/525650/first-goal.png"
+      },
+      "sha256": "56b053a383193c9f5f2f15cb1d856f3f51e9defd7d623560357fa09c3da98433"
+    },
+    "04.md": {
+      "id": 525651,
+      "images": {
+        "../assets/memory-ideas.png": "https://static.wikidocs.net/images/page/525651/memory-ideas.png"
+      },
+      "sha256": "46fd881d5dd550f7dcaa3f7d99f6b9f8573c72db2950c37a35ad23766415d9c2"
+    },
+    "05.md": {
+      "id": 525652,
+      "images": {
+        "../assets/connectors.png": "https://static.wikidocs.net/images/page/525652/connectors.png"
+      },
+      "sha256": "bbe17a0d2e4859fad8ccb4dea963d810cd8202e3a48233627f49327a22f032da"
+    },
+    "06.md": {
+      "id": 525653,
+      "images": {
+        "../assets/privacy-vm.png": "https://static.wikidocs.net/images/page/525653/privacy-vm.png"
+      },
+      "sha256": "2d753e89f4c63effe27cb21a28c194bc1c9c89ee10b43995636d8e31eea2d098"
+    },
+    "07.md": {
+      "id": 525654,
+      "images": {
+        "../assets/approval-gate.png": "https://static.wikidocs.net/images/page/525654/approval-gate.png"
+      },
+      "sha256": "3044383979ef4c314da956a5c299870e2b7d2506058e51236089f81a560a8e8f"
+    },
+    "08.md": {
+      "id": 525655,
+      "images": {
+        "../assets/approval-gate.png": "https://static.wikidocs.net/images/page/525655/approval-gate.png"
+      },
+      "sha256": "369d02e97654ab8c8a7007cb247664ad856f6c6b70a62352d9b6977bcef1f056"
+    },
+    "09.md": {
+      "id": 525656,
+      "images": {
+        "../assets/memory-ideas.png": "https://static.wikidocs.net/images/page/525656/memory-ideas.png"
+      },
+      "sha256": "0436d850cbe40a5967a105f536da5a4814e61cd3b26446a36407a6a0a2a2f57c"
+    },
+    "10.md": {
+      "id": 525657,
+      "images": {
+        "../assets/voice-check.png": "https://static.wikidocs.net/images/page/525657/voice-check.png"
+      },
+      "sha256": "06f28ed6bb6eb1c5c70c194bdf6e286a7e0c7b81205f6a08dacac5f7cf895d08"
+    },
+    "11.md": {
+      "id": 525658,
+      "images": {
+        "../assets/artifacts.png": "https://static.wikidocs.net/images/page/525658/artifacts.png"
+      },
+      "sha256": "ecc7cb2690fddcc9dd42303dd2145af3e4677926351b53a6f6ad884af3d4d0c1"
+    },
+    "12.md": {
+      "id": 525659,
+      "images": {
+        "../assets/first-goal.png": "https://static.wikidocs.net/images/page/525659/first-goal.png"
+      },
+      "sha256": "c6d4e57c1dc43ac9a801b49b1614e0c67e113648aea4df45ae47ebf6f81249d3"
+    },
+    "13.md": {
+      "id": 525660,
+      "images": {
+        "../assets/interests.png": "https://static.wikidocs.net/images/page/525660/interests.png"
+      },
+      "sha256": "0a141714b8ce167772fe8824cac9118e04c79057b50c8bf1a1a02e4f485ed5ad"
+    },
+    "14.md": {
+      "id": 525661,
+      "images": {
+        "../assets/privacy-vm.png": "https://static.wikidocs.net/images/page/525661/privacy-vm.png"
+      },
+      "sha256": "e0dcbee131dc7f59ec420f7aa0595732d1eaa7b80ecb0acb06065e3b1765a479"
+    },
+    "15.md": {
+      "id": 525662,
+      "images": {
+        "../assets/privacy-vm.png": "https://static.wikidocs.net/images/page/525662/privacy-vm.png"
+      },
+      "sha256": "c47833484d55021ba2d5b92235d9ec19c3718ba22f583c5a025692025834fcd9"
+    },
+    "16.md": {
+      "id": 525663,
+      "images": {
+        "../assets/recovery.png": "https://static.wikidocs.net/images/page/525663/recovery.png"
+      },
+      "sha256": "ac08a96bbca3c95e94943fae68db7667eac7b15b96efff24a01ede306e40c87e"
+    },
+    "17.md": {
+      "id": 525664,
+      "images": {
+        "../assets/recovery.png": "https://static.wikidocs.net/images/page/525664/recovery.png"
+      },
+      "sha256": "05e3d7371d5718792ae8103177fafb2207e03d15a5708e1bfb73e0f71dfd7cda"
+    },
+    "18.md": {
+      "id": 525665,
+      "images": {
+        "../assets/artifacts.png": "https://static.wikidocs.net/images/page/525665/artifacts.png"
+      },
+      "sha256": "f44d282b60ae4b4809a767da8b51d77f4971991c7cf2d752d7f14ec4c41e05d2"
+    },
+    "19.md": {
+      "id": 525666,
+      "images": {
+        "../assets/muse-official-icon.png": "https://static.wikidocs.net/images/page/525666/muse-official-icon.png"
+      },
+      "sha256": "98c5c831010db44eb771e41229f529a7e990c272617fa4f80bc3d19b202bd441"
+    }
+  },
+  "book_id": 22782
+}

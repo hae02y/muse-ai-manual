@@ -8,12 +8,12 @@
 | AI가 일을 끝까지 수행하도록 설계하는 법 | [처음 만나는 하네스](https://wikidocs.net/book/21451) | 공개 책 |
 | 화면을 보는 에이전트의 동작 | [처음 만나는 컴퓨터 사용 AI](https://wikidocs.net/book/22357) | 공개 책 |
 | 개인 에이전트 하나를 실제 질문으로 익히기 | [처음 쓰는 피클 AI](https://wikidocs.net/book/21970) | 공개 책 |
-| Meta의 개인 에이전트와 승인·기술 구조 | [처음 만나는 Muse](https://github.com/hae02y/muse-ai-manual) | GitHub 원고 공개·위키독스 게시 대기 |
+| Meta의 개인 에이전트와 승인·기술 구조 | [처음 만나는 Muse](https://wikidocs.net/book/22782) | 공개 책 · [GitHub 원고](https://github.com/hae02y/muse-ai-manual) |
 | 데이터 의미를 AI에 연결하기 | [처음 만나는 온톨로지](https://wikidocs.net/book/22079) | 공개 책 |
 | AI가 구매 과정을 바꾸는 흐름 | [처음 만나는 에이전틱 커머스](https://wikidocs.net/book/22086) | 공개 책 |
 | 의사결정 AI와 생물학 사례 | [처음 만나는 Jev](https://wikidocs.net/book/21616) · [처음 만나는 초파리 뇌](https://wikidocs.net/book/21794) | 공개 책 |
 
-피클 책은 기존 공개 제목을 유지합니다. Muse 원고는 독립 검수를 통과했고, 위키독스 게시와 공개 상태 확인이 끝나면 표에 위키독스 링크를 추가합니다. 다른 앱의 개별권도 같은 품질 기준을 통과한 뒤 추가합니다.
+피클 책은 기존 공개 제목을 유지합니다. Muse 원고는 독립 검수를 통과했고, 2026년 12월 26일 위키독스에 20개 장을 공개했습니다. 다른 앱의 개별권도 같은 품질 기준을 통과한 뒤 추가합니다.
 
 ## 다음 독립권 후보
 
