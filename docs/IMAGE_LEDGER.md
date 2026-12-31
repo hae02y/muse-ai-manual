@@ -1,17 +1,29 @@
 # 이미지 대장
 
-| 파일 | 위치 | 제작·출처와 표현 범위 |
-| --- | --- | --- |
-| `assets/muse-book-cover.png` | README, 00장 | 2026-12-26 이 책을 위해 생성한 새 일러스트. 파란 새는 설명용 마스코트이며 Meta의 공식 Muse 캐릭터나 로고가 아니다. 한글 제목을 눈으로 확인했다. |
-| `assets/first-goal.png` | 사용 시작·실습 관련 장 | 2026-12-26 생성한 독서모임 준비 개념 일러스트. 실제 제품 화면이 아니다. |
-| `assets/approval-gate.png` | 승인·구매 관련 장 | 2026-12-26 생성한 승인 경계 개념 일러스트. 실제 승인 카드가 아니다. |
-| `assets/privacy-vm.png` | 보안·검증 관련 장 | 2026-12-26 생성한 VM·자격 증명·검증 개념 일러스트. 공식 기술 아키텍처 도식이 아니다. |
-| `assets/connectors.png` | 연결·권한 관련 장 | 2026-12-26 생성한 메일·일정·사진 자료의 개별 접근을 보여 주는 개념 일러스트. 실제 연결 화면이 아니다. |
-| `assets/memory-ideas.png` | 목표·기억 관련 장 | 2026-12-26 생성한 기억·목표·제안의 구분 일러스트. 실제 기억 파일 화면이 아니다. |
-| `assets/artifacts.png` | 산출물 관련 장 | 2026-12-26 생성한 독서모임 준비 결과물 일러스트. 실제 Muse Artifact가 아니다. |
-| `assets/interests.png` | 관심사 공유 관련 장 | 2026-12-26 생성한 데이터 공유 경계 일러스트. Meta 앱의 데이터 흐름을 검증한 도식이 아니다. |
-| `assets/recovery.png` | 실패·복구 관련 장 | 2026-12-26 생성한 외부 기록 대조 일러스트. 실제 앱 화면이 아니다. |
-| `assets/voice-check.png` | 10장 | 2026-12-26 생성한 음성 대화·날짜·수신자 확인 일러스트. 실제 음성 화면이나 아바타가 아니다. |
-| `assets/muse-official-icon.ico` · `assets/muse-official-icon.png` | 제품 식별이 필요한 곳 | 2026-12-26 [Muse 공식 사이트](https://muse.ai/favicon.ico)가 제공한 아이콘을 PNG로 형식 변환했다. 상표는 Meta 소유이며 본문 설명의 식별 용도로만 사용한다. 인쇄·판촉 재사용 권리는 별도 확인한다. |
+**이미지 확인일: 2026-12-31.** Meta 한국 출시 자료에 공식 마스코트 졸리(Jolly)로 명시된 캐릭터를 사용한다. 표지는 공식 로고와 공식 GIF의 한 프레임을 배치한 저자의 비공식 안내서 디자인이다. 본문 이미지는 Meta 또는 Muse가 공개한 자료이며, 제품 화면 예시와 홍보 일러스트, 기술 도식을 캡션에서 구분한다. WebP 파일은 게시 호환성을 위해 PNG로 변환했다.
 
-본문에 그림을 넣을 때에는 대체 텍스트로 실제 그림에 보이는 내용을 설명하고, 개념 일러스트인지 공식 화면인지 캡션에서 구분한다.
+| 파일 | 공식 게시물·원본 | 범위 |
+| --- | --- | --- |
+| `assets/muse-book-cover-jolly.png`, `assets/muse-book-cover.png` | [공식 졸리](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) · [로고](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/) | 1000×1300 책 표지. 공식 원본을 배치하고 저자 제목을 추가. 기존 책 소개 URL을 위해 같은 표지를 두 경로로 제공. |
+| `assets/official-jolly.png` | [공식 게시물](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) · [공개 원본](https://about.fb.com/wp-content/uploads/2026/12/recap-muse.gif?fit=960%2C960) | Meta 공식 GIF 32번째 프레임을 PNG로 추출한 졸리(Jolly). |
+| `assets/official-logo.png` | [공식 게시물](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/) · [공개 원본](https://about.fb.com/ko/wp-content/uploads/sites/16/2026/12/%EB%AE%A4%EC%A6%88Muse-%EB%A1%9C%EA%B3%A0.png) | 공식 로고. |
+| `assets/official-jolly-korea.jpg` | [공식 게시물](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/) · [공개 원본](https://about.fb.com/ko/wp-content/uploads/sites/16/2026/12/%EB%AE%A4%EC%A6%88Muse%EC%9D%98-%EA%B3%B5%EC%8B%9D-%EB%A7%88%EC%8A%A4%EC%BD%94%ED%8A%B8-%EC%A1%B8%EB%A6%ACJolly_2.jpg?fit=2048%2C1152) | 한국 출시 공식 마스코트 이미지. |
+| `assets/official-jolly-connectors.png` | [공식 게시물](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) · [공개 원본](https://about.fb.com/wp-content/uploads/2026/12/20_cdff9e.png?fit=1274%2C1698) | 공식 연결 도구 소개용 홍보 이미지. |
+| `assets/official-web-permissions.png` | [공식 게시물](https://muse.ai/security-and-privacy) · [공개 원본](https://muse.ai/images/landing/privacy/feature-connectors.webp) | 공식 웹 접근 권한 관리 예시. |
+| `assets/official-restaurant.png` | [공식 게시물](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) · [공개 원본](https://about.fb.com/wp-content/uploads/2026/12/02_e09337.png?fit=1365%2C2053) | 공식 발표 속 식당 추천·지도 예시. |
+| `assets/official-goals.png` | [공식 게시물](https://muse.ai/blog/how-we-designed-muse) · [공개 원본](https://muse.ai/_next/static/immutable/media/goals.0afs6w3eczjsr.png) | Goals 화면 예시. |
+| `assets/official-ideas.png` | [공식 게시물](https://muse.ai/blog/how-we-designed-muse) · [공개 원본](https://muse.ai/_next/static/immutable/media/ideas.03w1vqmflzqox.png) | Ideas 화면 예시. |
+| `assets/official-architecture.png` | [공식 게시물](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) · [공개 원본](https://muse.ai/_next/static/immutable/media/system-architecture.1xqg466-0xllb.png) | 공식 기술 도식. |
+| `assets/official-checkout.png` | [공식 게시물](https://muse.ai/blog/how-we-designed-muse) · [공개 원본](https://muse.ai/_next/static/immutable/media/checkout.0nx6hmfxq6ara.png) | 공식 구매 승인 카드 예시. |
+| `assets/official-kakaopay.jpg` | [공식 게시물](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/) · [공개 원본](https://about.fb.com/ko/wp-content/uploads/sites/16/2026/12/%EC%82%AC%EC%A7%84%EC%9E%90%EB%A3%8C-%EB%AE%A4%EC%A6%88Muse%EC%9D%98-%EA%B3%B5%EC%8B%9D-%EB%A7%88%EC%8A%A4%EC%BD%94%ED%8A%B8-%EC%A1%B8%EB%A6%ACJolly.jpg?fit=960%2C960) | 한국 출시 보도자료의 졸리·카카오페이 이미지. |
+| `assets/official-memory.png` | [공식 게시물](https://muse.ai/security-and-privacy) · [공개 원본](https://muse.ai/images/landing/privacy/feature-memory.webp) | 공식 기억·개인정보 소개 이미지. |
+| `assets/official-voice.png` | [공식 게시물](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/) · [공개 원본](https://about.fb.com/wp-content/uploads/2026/11/01_Muse-Realtime-Voice-technology.png) | 실시간 음성과 아바타 공식 예시. |
+| `assets/official-artifacts.png` | [공식 게시물](https://muse.ai/blog/how-we-designed-muse) · [공개 원본](https://muse.ai/_next/static/immutable/media/artifacts.2gtkrb_-csikn.png) | 공식 Artifacts 화면 예시. |
+| `assets/official-spaces.png` | [공식 게시물](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/) · [공개 원본](https://about.fb.com/wp-content/uploads/2026/11/Design-the-Muse-App_Just-for-You_Social-Share.png?w=1200) | 공식 Spaces 소개 이미지. |
+| `assets/official-status.png` | [공식 게시물](https://muse.ai/blog/how-we-designed-muse) · [공개 원본](https://muse.ai/_next/static/immutable/media/status.38zbywac8-xmc.png) | 공식 활동 상태 화면 예시. |
+| `assets/official-passwords.png` | [공식 게시물](https://muse.ai/security-and-privacy) · [공개 원본](https://muse.ai/images/landing/privacy/feature-passwords.webp) | 공식 자격 증명 저장소 예시. |
+| `assets/official-network.jpg` | [공식 게시물](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) · [공개 원본](https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg) | 공식 Muse Network 홍보 이미지. |
+| `assets/official-sentinel.png` | [공식 게시물](https://muse.ai/security-and-privacy) · [공개 원본](https://muse.ai/images/landing/privacy/feature-sentinel.webp) | 공식 Sentinel 소개의 구매 승인 카드 예시. |
+| `assets/muse-official-icon.ico`, `assets/muse-official-icon.png` | [공식 사이트 아이콘](https://muse.ai/favicon.ico) | 공식 아이콘 형식 변환. |
+
+로고·캐릭터·공식 화면의 권리는 각각의 권리자에게 있다. 이 책은 사용법과 기술을 설명하는 비공식 편집물이다. 인쇄·판촉 재사용 권리는 별도로 확인한다.

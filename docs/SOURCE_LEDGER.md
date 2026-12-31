@@ -16,3 +16,9 @@
 | 15 | [Muse Network 기술 글](https://muse.ai/blog/how-we-built-muse-network) | 다른 이용자 에이전트와의 연결 및 권한 경계에 대한 회사의 설명 |
 
 위 자료는 기업의 공개 설명이다. 보안 효과와 작업 성공률을 독립 측정한 결과로 읽지 않는다. 장별 신규 자료는 본문 주장 근처에 링크하고 이 대장에 확인일과 함께 추가한다.
+
+## 2026-12-31 이미지 출처 추가
+
+- [Meta 2026년 결산](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/): 공식 졸리 GIF, 연결 도구·식당 추천 이미지.
+- [음성·표현형 아바타 발표](https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/) · [Spaces 발표](https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/) · [Muse Network 발표](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/): 기능별 공식 이미지.
+- 개별 이미지 원본과 캡션의 표현 범위는 [이미지 대장](IMAGE_LEDGER.md)에서 확인한다. 기능 설명의 기존 확인일은 각 장에 유지한다.

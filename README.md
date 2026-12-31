@@ -2,9 +2,11 @@
 
 ![Muse 공식 사이트에서 제공한 앱 아이콘](assets/muse-official-icon.png)
 
-![처음 만나는 Muse 책 표지: 파란 새가 일정·메일·웹 작업을 따라가는 일러스트](assets/muse-book-cover.png)
+![처음 만나는 Muse 표지: 손을 흔드는 공식 마스코트 졸리와 Muse 로고](assets/muse-book-cover-jolly.png)
 
-*앱 아이콘: [Muse 공식 사이트](https://muse.ai/favicon.ico) 제공. 표지의 파란 새는 이 책에서 만든 설명용 마스코트입니다.*
+*표지에는 Meta가 공개한 [공식 마스코트 졸리(Jolly)](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/)와 공식 Muse 로고를 사용했습니다. 졸리의 모습은 [Meta 2026년 결산의 공식 애니메이션](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)에서 가져왔고, 책 표지의 제목과 배치는 저자가 구성했습니다. 이 책은 비공식 한국어 안내서입니다.*
+
+*앱 아이콘 출처: [Muse 공식 사이트](https://muse.ai/favicon.ico).*
 
 Meta의 개인 AI 에이전트 **Muse(뮤즈)**를 한국에서 처음 접하는 사람을 위한 비공식 안내서입니다. 동네 독서모임의 겨울 모임을 준비하는 하나의 사례로 시작해 자료 연결, 조사, 계획, 승인, 결과 확인을 차례로 다룹니다. 뒷부분에서는 Secure VM, Sentinel, 자격 증명 분리, 관심사 공유를 공개 자료에 근거해 분석합니다.
 
