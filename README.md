@@ -28,6 +28,18 @@ Meta의 개인 AI 에이전트 **Muse(뮤즈)**를 한국에서 처음 접하는
 
 [들어가며](pages/00.md) · [목차](TOC.md) · [시리즈 길잡이](SERIES.md) · [이미지 대장](docs/IMAGE_LEDGER.md)
 
+## 함께 읽는 개인 AI 에이전트 시리즈
+
+같은 일을 여러 제품에 작은 단계로 맡겨 보고 실행 환경과 승인, 완료 증거를 비교할 수 있습니다.
+
+| 책 | 다음에 살펴볼 내용 |
+| --- | --- |
+| [처음 쓰는 피클 AI](https://wikidocs.net/book/21970) | 웹·전화 위임, 작업 카드, Vault와 접근 기록 |
+| [처음 만나는 Claude Duet](https://wikidocs.net/book/22855) | 업무 브리핑, Tasks, 루틴, 연결 앱 및 클라우드 컴퓨터 |
+| [처음 만나는 네이버 버드(Bird)](https://wikidocs.net/book/22856) | 네이버 서비스 API, 생활·매장 관리 및 최종 승인 |
+
+[네 권의 시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)에서 공통 실습과 선택 기준을 살펴보세요. [처음 만나는 하네스](https://wikidocs.net/book/21451)와 [처음 만나는 MCP](https://wikidocs.net/book/21745)도 함께 읽을 수 있습니다.
+
 ## 독자 오픈채팅방
 
 [카카오톡 오픈채팅방](https://open.kakao.com/o/glN01iXi)에서 책의 예시를 자기 상황에 맞게 바꾸어 이야기할 수 있습니다. 이 방은 Meta의 공식 고객지원이 아닙니다. 비밀번호·인증번호·카드 정보·타인의 개인정보를 공유하지 마세요.
