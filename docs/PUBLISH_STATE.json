@@ -4,7 +4,7 @@
       "id": 525647,
       "images": {
         "../assets/muse-official-icon.png": "https://static.wikidocs.net/images/page/525647/muse-official-icon.png",
-        "../assets/muse-book-cover-jolly.png": "https://static.wikidocs.net/images/page/525647/muse-book-cover-jolly.png"
+        "../assets/muse-book-cover-jolly.png": "https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/assets/muse-book-cover-jolly.png"
       },
       "sha256": "ce058cff33e8c5949e77f478d47bcc022bfe085211671abe512193f6e307f27b"
     },
@@ -150,5 +150,7 @@
       "sha256": "236754968765329b0a7e31657b5aeb76e075b088f0be1b497509d781050d0430"
     }
   },
-  "book_id": 22782
+  "book_id": 22782,
+  "desired_book_title": "처음 쓰는 뮤즈 AI: 개인 AI 에이전트 사용과 기술 이해",
+  "book_title_update_status": "pending_authenticated_book_settings"
 }

@@ -18,11 +18,11 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = sorted((ROOT / "pages").glob("[0-1][0-9].md"))
 STATE = ROOT / "docs" / "PUBLISH_STATE.json"
 IMAGE_BASE = "https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/assets/"
-TITLE = "처음 만나는 Muse: 개인 AI 에이전트 사용과 기술 이해"
+TITLE = "처음 쓰는 뮤즈 AI: 개인 AI 에이전트 사용과 기술 이해"
 SUMMARY = (
     "Meta Muse를 한국에서 처음 만나는 독자를 위한 비공식 안내서. "
     "첫 작업부터 연결·승인·보안 구조·실패 복구까지 공식 자료와 실습 예시로 설명합니다.\n\n"
-    f"![처음 만나는 Muse 표지]({IMAGE_BASE}muse-book-cover.png)\n\n"
+    f"![처음 쓰는 뮤즈 AI 표지]({IMAGE_BASE}muse-book-cover.png)\n\n"
     "**함께 읽기:** [처음 쓰는 피클 AI](https://wikidocs.net/book/21970) · "
     "[처음 만나는 하네스](https://wikidocs.net/book/21451) · "
     "[시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)\n\n"
@@ -140,6 +140,12 @@ def main():
         item = live_pages[state["pages"][path.name]["id"]]
         if item.get("open_yn") != "Y" or item.get("content", "").strip() != render(path, state).strip():
             raise RuntimeError(f"Published content mismatch: {path.name}")
+    state['desired_book_title'] = TITLE
+    state['observed_book_title'] = live.get('subject')
+    state['book_title_update_status'] = 'verified' if state['observed_book_title'] == TITLE else 'pending_authenticated_book_settings'
+    save(state)
+    if state['book_title_update_status'] != 'verified':
+        print('Book title metadata requires the authenticated book settings editor.', flush=True)
     print(f"Verified https://wikidocs.net/book/{state['book_id']} ({len(expected)} pages)")
 
 

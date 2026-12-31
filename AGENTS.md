@@ -1,6 +1,6 @@
 # Muse 책 원고 작업 지침
 
-이 저장소는 비개발자를 위한 비공식 책 「처음 만나는 Muse: 개인 AI 에이전트 사용과 기술 이해」의 편집 원본이다.
+이 저장소는 비개발자를 위한 비공식 책 「처음 쓰는 뮤즈 AI: 개인 AI 에이전트 사용과 기술 이해」의 편집 원본이다.
 
 1. `README.md`, `TOC.md`, `docs/WRITING_GUIDE.md`, `docs/SOURCE_LEDGER.md`, `docs/IMAGE_LEDGER.md`, `SERIES.md`를 먼저 읽는다.
 2. Muse의 현행 기능은 2026-12-26 기준 공식 자료로 재확인하고, 실제 계정에서 시험하지 않은 기능을 성공 사례로 쓰지 않는다.
